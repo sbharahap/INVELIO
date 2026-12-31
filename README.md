@@ -5,7 +5,7 @@ INVELIO is a multi-agent stock research platform for the Indonesia Stock Exchang
 1. **Edition 1 (this repository):** Local on-device LLM architecture running Qwen via Ollama, ChromaDB vector retrieval, PostgreSQL historical market tables, FastAPI, four LangGraph agents, and a native SwiftUI iOS client (`SahamAI` / `SahamIndo`).
 2. **Edition 2 ([viraftryn/Sectors-Hackathon](https://github.com/viraftryn/Sectors-Hackathon)):** Cloud edition built with the same team for the Sectors AI Hackathon (Oct 2026) using Google Gemini API, Sectors Financial API v2, Sectors MCP Server, dual-layer caching (cutting repeated API calls from ~2,000 to 290), and 120 automated pytest backend checks.
 
-Full visual case study and demos: [sbharahap.my.id](https://sbharahap.my.id)
+Full visual case study and demos: [INVELIO on sbharahap.my.id](https://sbharahap.my.id/#project-invelio)
 
 ## System overview
 
